@@ -26,6 +26,16 @@
 </p>
 
 
+
+<h2>▶️ Comece aqui / Start here</h2>
+
+<p>
+<strong>Aulas em sequência, com passo a passo:</strong>
+<a href="docs/aulas/README.md">docs/aulas/README.md</a> — todas as aulas em ordem,
+com pré-requisito, tempo estimado, saída esperada, exercício e checkbox de progresso.
+Inclui a <a href="docs/aulas/trilha-github.md">trilha de GitHub (24 lições)</a>.
+</p>
+
 <h2>Introduction</h2>
 
 Welcome to the Self-Learning Programming Progress Tracker!<br>  
