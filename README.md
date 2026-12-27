@@ -36,6 +36,9 @@ com pré-requisito, tempo estimado, saída esperada, exercício e checkbox de pr
 Inclui a <a href="docs/aulas/trilha-github.md">trilha de GitHub (24 lições)</a>.
 </p>
 
+
+<p><strong>🗺️ Navegação completa:</strong> <a href="docs/navegacao.md">todas as pastas por área</a> · <a href="docs/trilhas.md">trilhas de estudo</a> · <a href="docs/catalogo.md">catálogo</a> · <a href="docs/README.md">biblioteca</a></p>
+
 <h2>Introduction</h2>
 
 Welcome to the Self-Learning Programming Progress Tracker!<br>  
