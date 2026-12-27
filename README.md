@@ -174,3 +174,7 @@ Thank you for taking the time to explore my self-learning programming progress t
 This project reflects my dedication, determination, and love for programming. I am continuously growing and expanding my skill set, and I look forward to further challenges and opportunities that will fuel my learning journey.
 <br> <br>
 Happy coding!
+
+---
+
+<p align="center">© 2026 Kalish World. Todos os direitos reservados.</p>
