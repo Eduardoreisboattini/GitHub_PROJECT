@@ -1,0 +1,96 @@
+# 📖 Capítulos — aula de abertura de cada pasta
+
+Cada pasta original ganhou uma página de abertura com objetivo, exemplo e exercício. Pastas originais intactas.
+
+- [01 Basic Programming Concepts](00-01-basic-programming-concepts.md) — pasta `#00_01.Basic_Programming_Concepts`
+- [02 Data Structures](00-02-data-structures.md) — pasta `#00_02.Data_Structures`
+- [03 Basic Mathematics](00-03-basic-mathematics.md) — pasta `#00_03.Basic_Mathematics`
+- [04 Problem-Solving Techniques](00-04-problem-solving-techniques.md) — pasta `#00_04.Problem-Solving_Techniques`
+- [05 Understanding of Memory Management](00-05-understanding-of-memory-management.md) — pasta `#00_05.Understanding_of_Memory_Management`
+- [06  Recursion](00-06-recursion.md) — pasta `#00_06._Recursion`
+- [07 Version Control](00-07-version-control.md) — pasta `#00_07.Version_Control`
+- [11 Object-Oriented Programming OOP](00-11-object-oriented-programming-oop.md) — pasta `#00_11.Object-Oriented_Programming_OOP`
+- [12 Logic and Boolean Algebra](00-12-logic-and-boolean-algebra.md) — pasta `#00_12.Logic_and_Boolean_Algebra`
+- [13 Algorithms and Data Structures](00-13-algorithms-and-data-structures.md) — pasta `#00_13.Algorithms_and_Data_Structures`
+- [14 Design Patterns](00-14-design-patterns.md) — pasta `#00_14.Design_Patterns`
+- [15 Software Development Principles](00-15-software-development-principles.md) — pasta `#00_15.Software_Development_Principles`
+- [Languages and Tools](00-languages-and-tools.md) — pasta `#00_Languages_and_Tools`
+- [Learning Process](00-learning-process.md) — pasta `#00_Learning_Process`
+- [Programming Languages](00-programming-languages.md) — pasta `#00_Programming_Languages`
+- [Projects](00-projects.md) — pasta `#00_Projects`
+- [Resources](00-resources.md) — pasta `#00_Resources`
+- [Arduino](0100-arduino.md) — pasta `#0100 Arduino`
+- [English](01-english.md) — pasta `#01_English`
+- [Apple Mac](02-apple-mac.md) — pasta `#02_Apple_Mac`
+- [NoSQL](03-nosql.md) — pasta `#03_NoSQL`
+- [MySQL](04-mysql.md) — pasta `#04_MySQL`
+- [Transact-SQL](05-transact-sql.md) — pasta `#05_Transact-SQL`
+- [JSON](06-json.md) — pasta `#06_JSON`
+- [React](07-react.md) — pasta `#07_React`
+- [next js](08-next-js.md) — pasta `#08_next.js`
+- [Linux](09-linux.md) — pasta `#09_Linux`
+- [Bash](10-bash.md) — pasta `#10_Bash`
+- [Google Cloud Platform (GCP)](11-google-cloud-platform-gcp.md) — pasta `#11_Google_Cloud_Platform_(GCP)`
+- [Google Analytics](12-google-analytics.md) — pasta `#12_Google_Analytics`
+- [Windows Azure](13-windows-azure.md) — pasta `#13_Windows_Azure`
+- [IT Operations](14-it-operations.md) — pasta `#14_IT_Operations`
+- [Windows Server](15-windows-server.md) — pasta `#15_Windows_Server`
+- [Amazon Web Services](16-amazon-web-services.md) — pasta `#16_Amazon_Web_Services`
+- [Front-End Development](17-front-end-development.md) — pasta `#17_Front-End_Development`
+- [HTML](18-html.md) — pasta `#18_HTML`
+- [CSS](19-css.md) — pasta `#19_CSS`
+- [CSS - Bootstrap](19-css-bootstrap.md) — pasta `#19_CSS_-_Bootstrap`
+- [JavaScript](20-javascript.md) — pasta `#20_JavaScript`
+- [PHP](21-php.md) — pasta `#21_PHP`
+- [Agile Mehodologies](23-agile-mehodologies.md) — pasta `#23_Agile_Mehodologies`
+- [Machine Learning](24-machine-learning.md) — pasta `#24_Machine_Learning`
+- [Java](25-java.md) — pasta `#25_Java`
+- [C++](26-c.md) — pasta `#26_C++`
+- [C](26-c.md) — pasta `#26_C`
+- [C#](27-c.md) — pasta `#27_C#`
+- [Python](28-python.md) — pasta `#28_Python`
+- [Cybersecurity](30-cybersecurity.md) — pasta `#30_Cybersecurity`
+- [Microsoft Project](31-microsoft-project.md) — pasta `#31_Microsoft_Project`
+- [Microsoft Power BI](32-microsoft-power-bi.md) — pasta `#32_Microsoft_Power_BI`
+- [Microsoft Excel](33-microsoft-excel.md) — pasta `#33_Microsoft_Excel`
+- [Microsoft Onenote](34-microsoft-onenote.md) — pasta `#34_Microsoft_Onenote`
+- [Microsoft Access](35-microsoft-access.md) — pasta `#35_Microsoft_Access`
+- [Microsoft Word](36-microsoft-word.md) — pasta `#36_Microsoft_Word`
+- [Microsoft Power Point](37-microsoft-power-point.md) — pasta `#37_Microsoft_Power_Point`
+- [Microsoft Outlook](38-microsoft-outlook.md) — pasta `#38_Microsoft_Outlook`
+- [Microsoft Sharepoint](39-microsoft-sharepoint.md) — pasta `#39_Microsoft_Sharepoint`
+- [Microsoft Visio](40-microsoft-visio.md) — pasta `#40_Microsoft_Visio`
+- [AutoCAD](41-autocad.md) — pasta `#41_AutoCAD`
+- [Matlab](42-matlab.md) — pasta `#42_Matlab`
+- [SEO Foundations](43-seo-foundations.md) — pasta `#43_SEO_Foundations`
+- [Social Media Marketing](43-social-media-marketing.md) — pasta `#43_Social_Media_Marketing`
+- [Object Oriented Programming (OOP)](44-object-oriented-programming-oop.md) — pasta `#44_Object_Oriented_Programming_(OOP)`
+- [Accounting](45-accounting.md) — pasta `#45_Accounting`
+- [Statistics](47-statistics.md) — pasta `#47_Statistics`
+- [Job Search Strategies](48-job-search-strategies.md) — pasta `#48_Job_Search_Strategies`
+- [R (Programming Language)](49-r-programming-language.md) — pasta `#49_R_(Programming_Language)`
+- [Dashboard](50-dashboard.md) — pasta `#50_Dashboard`
+- [Ruby](51-ruby.md) — pasta `#51_Ruby`
+- [VBA](52-vba.md) — pasta `#52_VBA`
+- [Assembly](53-assembly.md) — pasta `#53_Assembly`
+- [Linux](53-linux.md) — pasta `#53_Linux`
+- [Google Sheets API - Python Integration](55-google-sheets-api-python-integration.md) — pasta `#55_Google_Sheets_API_-_Python_Integration`
+- [GitHub Programming Extensions](56-github-programming-extensions.md) — pasta `#56_GitHub_Programming_Extensions`
+- [NumPy](57-numpy.md) — pasta `#57_NumPy`
+- [SCRUM](58-scrum.md) — pasta `#58_SCRUM`
+- [PMP](59-pmp.md) — pasta `#59_PMP`
+- [IT Operations](60-it-operations.md) — pasta `#60_IT_Operations`
+- [Angular](61-angular.md) — pasta `#61_Angular`
+- [Swift](62-swift.md) — pasta `#62_Swift`
+- [Go](63-go.md) — pasta `#63_Go`
+- [TypeScript](64-typescript.md) — pasta `#64_TypeScript`
+- [Shell Scripting](65-shell-scripting.md) — pasta `#65_Shell_Scripting`
+- [Groovy](66-groovy.md) — pasta `#66_Groovy`
+- [R](67-r.md) — pasta `#67_R`
+- [Kotlin](68-kotlin.md) — pasta `#68_Kotlin`
+- [Matlab](69-matlab.md) — pasta `#69_Matlab`
+- [JUMPER](73-jumper.md) — pasta `#73_JUMPER`
+- [MarkDown](79-markdown.md) — pasta `#79_MarkDown`
+- [Data Analysis](80-data-analysis.md) — pasta `#80_Data_Analysis`
+- [# 75 IA AGENT](75-ia-agent.md) — pasta `#_75_IA_AGENT`
+- [dia-004-powershell](dia-004-powershell.md) — pasta `dia-004-powershell`
