@@ -12,7 +12,8 @@ Python · Bash · SQL · PowerShell · Cibersegurança
 
 </div>
 
-## Progresso
+<details>
+<summary><b>Progresso</b></summary>
 
 | Dia | Programa | Aula | Vídeo |
 |---|---|---|---|
@@ -21,7 +22,10 @@ Python · Bash · SQL · PowerShell · Cibersegurança
 | 003 | SQL · formigas | [aula](docs/aulas/dia-003-sql-formigas.md) | [▶](https://youtu.be/id0kADTQz7E) |
 | 004 | PowerShell · patrulha | [aula](docs/aulas/dia-004-powershell-formigas.md) | [▶](https://youtu.be/IsjgHkpHVhU) |
 
-## Áreas
+</details>
+
+<details>
+<summary><b>Áreas</b></summary>
 
 <details><summary><b>Fundamentos</b></summary><a href="docs/navegacao.md">Ver pastas da área</a></details>
 <details><summary><b>Linguagens</b></summary><a href="docs/navegacao.md">Ver pastas da área</a></details>
@@ -31,6 +35,8 @@ Python · Bash · SQL · PowerShell · Cibersegurança
 <details><summary><b>Microsoft</b></summary><a href="docs/navegacao.md">Ver pastas da área</a></details>
 <details><summary><b>Web</b></summary><a href="docs/navegacao.md">Ver pastas da área</a></details>
 <details><summary><b>Cibersegurança / IA</b></summary><a href="docs/navegacao.md">Ver pastas da área</a></details>
+
+</details>
 
 <br>
 <br>
