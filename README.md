@@ -1,3 +1,52 @@
+<div align="center">
+
+# KALISH WORLD
+**Um programa por dia útil, aos 51.**
+
+Python · Bash · SQL · PowerShell · Cibersegurança
+
+[![](https://img.shields.io/badge/📚_AULAS-1f6feb?style=for-the-badge)](docs/aulas/README.md)
+[![](https://img.shields.io/badge/🗂_CAPÍTULOS-238636?style=for-the-badge)](docs/capitulos/README.md)
+[![](https://img.shields.io/badge/🧭_TRILHAS-8957e5?style=for-the-badge)](docs/trilhas.md)
+[![](https://img.shields.io/badge/▶_YOUTUBE-da3633?style=for-the-badge)](https://www.youtube.com/@kalishworld)
+
+</div>
+
+<details>
+<summary><b>Progresso</b></summary>
+
+| Dia | Programa | Aula | Vídeo |
+|---|---|---|---|
+| 001 | Python · logs | [aula](docs/aulas/dia-001-python-logs.md) | [▶](https://youtu.be/4qLX1b7RPAc) |
+| 002 | Bash · logs | [aula](docs/aulas/dia-002-bash-logs.md) | [▶](https://youtu.be/enR-rTGRxNM) |
+| 003 | SQL · formigas | [aula](docs/aulas/dia-003-sql-formigas.md) | [▶](https://youtu.be/id0kADTQz7E) |
+| 004 | PowerShell · patrulha | [aula](docs/aulas/dia-004-powershell-formigas.md) | [▶](https://youtu.be/IsjgHkpHVhU) |
+
+</details>
+
+<details>
+<summary><b>Áreas</b></summary>
+
+<details><summary><b>Fundamentos</b></summary><a href="docs/navegacao.md">Ver pastas da área</a></details>
+<details><summary><b>Linguagens</b></summary><a href="docs/navegacao.md">Ver pastas da área</a></details>
+<details><summary><b>Linux / Infra</b></summary><a href="docs/navegacao.md">Ver pastas da área</a></details>
+<details><summary><b>Dados / SQL</b></summary><a href="docs/navegacao.md">Ver pastas da área</a></details>
+<details><summary><b>Cloud</b></summary><a href="docs/navegacao.md">Ver pastas da área</a></details>
+<details><summary><b>Microsoft</b></summary><a href="docs/navegacao.md">Ver pastas da área</a></details>
+<details><summary><b>Web</b></summary><a href="docs/navegacao.md">Ver pastas da área</a></details>
+<details><summary><b>Cibersegurança / IA</b></summary><a href="docs/navegacao.md">Ver pastas da área</a></details>
+
+</details>
+
+<br>
+<br>
+<br>
+
+---
+
+<br>
+<br>
+
 <h1 align="center">GitHub PROJECT</h1>
 
 <p align="center">
@@ -125,3 +174,7 @@ Thank you for taking the time to explore my self-learning programming progress t
 This project reflects my dedication, determination, and love for programming. I am continuously growing and expanding my skill set, and I look forward to further challenges and opportunities that will fuel my learning journey.
 <br> <br>
 Happy coding!
+
+---
+
+<p align="center">© 2026 Kalish World. Todos os direitos reservados.</p>
