@@ -135,4 +135,8 @@ Happy coding!
 
 <p><strong>Dia 006 — Backup com data no nome (Bash):</strong> <a href="docs/aulas/dia-006-bash-backup.md">aula completa</a> · <a href="dia-006-bash/backup.sh">programa</a></p>
 
+<h2>Progresso — Dia 007</h2>
+
+<p><strong>Dia 007 — Para onde vai o dinheiro? (SQL):</strong> <a href="docs/aulas/dia-007-sql-gastos.md">aula completa</a> · <a href="dia-007-sql/gastos.sql">programa</a> — o último programa de 2026.</p>
+
 <p>© 2026 Kalish World. Todos os direitos reservados.</p>
