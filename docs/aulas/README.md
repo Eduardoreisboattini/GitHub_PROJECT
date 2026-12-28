@@ -34,6 +34,7 @@ adivinhar por onde começar nem o que vem depois.
 | 004 | [PowerShell: patrulha das formigas](dia-004-powershell-formigas.md) | Aula 003 + PowerShell (Windows) | 15–20 min | contado tentativas barradas com `Where-Object`, `Group-Object` e `Sort-Object` e disparado o alerta da rota principal | - [ ] |
 | 005 | [Python: auditor de senha](dia-005-python-senha.md) | Aula 001 (função e lista) + Python 3 | 30–45 min | Uma função que avalia a senha em 5 critérios e devolve nota e dicas | - [ ] |
 | 006 | [Bash: backup com data no nome](dia-006-bash-backup.md) | Aula 002 (terminal) + Bash | 30–45 min | Um script que compacta a pasta de documentos com a data no nome do arquivo | - [ ] |
+| 007 | [SQL: para onde vai o dinheiro?](dia-007-sql-gastos.md) | Aula 003 (SQLite) | 30–45 min | Uma tabela de gastos somada por categoria, do maior para o menor | - [ ] |
 
 **Sequência dos passos para concluir a Trilha 1:**
 
@@ -46,7 +47,8 @@ adivinhar por onde começar nem o que vem depois.
 6. Faça a Aula 004 inteira — o mesmo contar-e-alertar, agora no PowerShell do Windows.
 7. Faça a Aula 005 inteira — agora a senha da cozinha precisa aguentar as formigas.
 8. Faça a Aula 006 inteira — backup com data no nome, para nunca mais perder arquivo.
-9. Com as seis marcadas, você já sabe ler log, filtrar no terminal e
+9. Faça a Aula 007 inteira — o último programa de 2026: para onde vai o dinheiro?
+10. Com as sete marcadas, você já sabe ler log, filtrar no terminal e
    consultar banco de dados — a base do trabalho de suporte/infra e de
    segurança (SOC/blue team).
 
