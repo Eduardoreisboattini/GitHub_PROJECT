@@ -6,4 +6,4 @@
 | 002 | Bash logs | aulas/dia-002 | YouTube |
 | 003 | SQL formigas | aulas/dia-003 | YouTube |
 | 004 | PowerShell formigas | aulas/dia-004 | YouTube |
-| 005 | Python senha | em preparo | — |
+| 005 | Python senha | [aulas/dia-005-python-senha](aulas/dia-005-python-senha.md) | [YouTube](https://youtu.be/EyYT0prYH_k) |
