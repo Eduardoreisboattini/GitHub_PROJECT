@@ -8,3 +8,6 @@
 5. [📓 Diário de bordo](diario/)
 
 Nenhuma pasta original foi movida, renomeada ou apagada.
+## Aula mais recente
+
+- **Dia 005** — [Auditor de senha (Python)](aulas/dia-005-python-senha.md)
