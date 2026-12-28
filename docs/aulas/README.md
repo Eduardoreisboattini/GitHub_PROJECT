@@ -32,6 +32,7 @@ adivinhar por onde começar nem o que vem depois.
 | 002 | [Bash: o mesmo problema só com o terminal](dia-002-bash-logs.md) | Aula 001 + terminal Linux (ou WSL/Git Bash) | 30–45 min | resolvido o mesmo problema com `grep`, `awk`, `sort` e `uniq` ligados por pipe | - [ ] |
 | 003 | [SQL: o exército de formigas vira banco de dados](dia-003-sql-formigas.md) | Aula 002 + SQLite instalado | 30–45 min | criado uma tabela, agrupado e somado com `GROUP BY`/`SUM` e disparado alerta com `HAVING` | - [ ] |
 | 004 | [PowerShell: patrulha das formigas](dia-004-powershell-formigas.md) | Aula 003 + PowerShell (Windows) | 15–20 min | contado tentativas barradas com `Where-Object`, `Group-Object` e `Sort-Object` e disparado o alerta da rota principal | - [ ] |
+| 005 | [Python: auditor de senha](dia-005-python-senha.md) | Aula 001 (função e lista) + Python 3 | 30–45 min | Uma função que avalia a senha em 5 critérios e devolve nota e dicas | - [ ] |
 
 **Sequência dos passos para concluir a Trilha 1:**
 
@@ -42,7 +43,8 @@ adivinhar por onde começar nem o que vem depois.
 4. Instale/confira o SQLite (`sqlite3 --version`).
 5. Faça a Aula 003 inteira, incluindo a modificação.
 6. Faça a Aula 004 inteira — o mesmo contar-e-alertar, agora no PowerShell do Windows.
-7. Com as quatro marcadas, você já sabe ler log, filtrar no terminal e
+7. Faça a Aula 005 inteira — agora a senha da cozinha precisa aguentar as formigas.
+8. Com as cinco marcadas, você já sabe ler log, filtrar no terminal e
    consultar banco de dados — a base do trabalho de suporte/infra e de
    segurança (SOC/blue team).
 
