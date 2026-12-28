@@ -131,4 +131,8 @@ Happy coding!
 
 <p><strong>Dia 005 — Auditor de senha (Python):</strong> <a href="docs/aulas/dia-005-python-senha.md">aula completa</a> · <a href="dia-005-python/auditor_senha.py">programa</a> · <a href="https://youtu.be/EyYT0prYH_k">vídeo</a></p>
 
+<h2>Progresso — Dia 006</h2>
+
+<p><strong>Dia 006 — Backup com data no nome (Bash):</strong> <a href="docs/aulas/dia-006-bash-backup.md">aula completa</a> · <a href="dia-006-bash/backup.sh">programa</a></p>
+
 <p>© 2026 Kalish World. Todos os direitos reservados.</p>
