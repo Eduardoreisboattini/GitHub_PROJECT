@@ -12,3 +12,4 @@ Nenhuma pasta original foi movida, renomeada ou apagada.
 
 - **Dia 005** — [Auditor de senha (Python)](aulas/dia-005-python-senha.md)
 - **Dia 006** — [Backup com data no nome (Bash)](aulas/dia-006-bash-backup.md)
+- **Dia 007** — [Para onde vai o dinheiro? (SQL)](aulas/dia-007-sql-gastos.md)
