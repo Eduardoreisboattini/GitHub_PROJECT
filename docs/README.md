@@ -11,3 +11,4 @@ Nenhuma pasta original foi movida, renomeada ou apagada.
 ## Aula mais recente
 
 - **Dia 005** — [Auditor de senha (Python)](aulas/dia-005-python-senha.md)
+- **Dia 006** — [Backup com data no nome (Bash)](aulas/dia-006-bash-backup.md)
